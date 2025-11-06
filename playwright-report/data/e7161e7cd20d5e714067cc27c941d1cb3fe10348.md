@@ -1,0 +1,605 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=e4]: Skip to main content
+  - generic [ref=e6]:
+    - generic:
+      - banner [ref=e9]:
+        - navigation [ref=e10]:
+          - link "Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - img [ref=e16]
+            - img [ref=e30]
+          - search [ref=e47]:
+            - generic [ref=e49]:
+              - img [ref=e51]
+              - textbox [ref=e54]:
+                - /placeholder: Search Reddit
+          - generic [ref=e56]:
+            - button "Get App" [ref=e63] [cursor=pointer]:
+              - generic [ref=e64]:
+                - img [ref=e66]
+                - generic [ref=e68]: Get App
+            - link "Log In" [ref=e72] [cursor=pointer]:
+              - /url: https://www.reddit.com/login/
+              - generic [ref=e74]: Log In
+            - button "Expand user menu" [ref=e79] [cursor=pointer]:
+              - img [ref=e82]
+              - generic [ref=e84]:
+                - generic: Expand user menu
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - generic [ref=e91]:
+            - list [ref=e92]:
+              - generic:
+                - listitem [ref=e95]:
+                  - link "r/politics - Nancy Pelosi announces her retirement from Congress Pelosi announces retirement Nancy Pelosi announces her retirement from Congress r/politics icon r/politics and more" [ref=e96] [cursor=pointer]:
+                    - /url: /search/?q=Pelosi+AND+%28retirement+OR+retires%29&source=trending&cId=b33c4ca9-977d-4437-a853-9184a7d391d0&iId=224c6c65-2ab4-4386-9eae-552098c80f19
+                    - img "r/politics - Nancy Pelosi announces her retirement from Congress"
+                    - generic [ref=e98]:
+                      - heading "Pelosi announces retirement" [level=2] [ref=e99]
+                      - paragraph [ref=e100]: Nancy Pelosi announces her retirement from Congress
+                      - generic [ref=e101]:
+                        - img "r/politics icon" [ref=e105]
+                        - generic [ref=e106]: r/politics
+                        - generic [ref=e107]: and more
+                - listitem [ref=e110]:
+                  - generic "Smarter. Easier. More helpful." [ref=e111]:
+                    - link "u/amazonalexa - Smarter. Easier. More helpful. All-new Alexa+ Smarter. Easier. More helpful. r/u_amazonalexa icon u/amazonalexa Promoted" [ref=e114] [cursor=pointer]:
+                      - /url: /search/?q=amazon+alexa%2B&source=promoted_trend&cId=b33c4ca9-977d-4437-a853-9184a7d391d0&iId=3663fee3-88bf-45bb-8cd3-fb7775822bf6
+                      - generic:
+                        - img "u/amazonalexa - Smarter. Easier. More helpful."
+                        - generic [ref=e116]:
+                          - heading "All-new Alexa+" [level=2] [ref=e117]
+                          - paragraph [ref=e118]: Smarter. Easier. More helpful.
+                          - generic [ref=e119]:
+                            - img "r/u_amazonalexa icon" [ref=e123]
+                            - generic [ref=e124]: u/amazonalexa
+                            - generic [ref=e125]: Promoted
+                - listitem [ref=e128]:
+                  - link "r/sports - Dallas Cowboys player Marshawn Kneeland dies at 24 Cowboys DE Kneeland dies at 24 Dallas Cowboys player Marshawn Kneeland dies at 24 r/sports icon r/sports and more" [ref=e129] [cursor=pointer]:
+                    - /url: /search/?q=%22Marshawn+Kneeland%22&source=trending&cId=b33c4ca9-977d-4437-a853-9184a7d391d0&iId=d9532fe4-fb8d-4a8f-a91e-ce6a6fd3de66
+                    - img "r/sports - Dallas Cowboys player Marshawn Kneeland dies at 24"
+                    - generic [ref=e131]:
+                      - heading "Cowboys DE Kneeland dies at 24" [level=2] [ref=e132]
+                      - paragraph [ref=e133]: Dallas Cowboys player Marshawn Kneeland dies at 24
+                      - generic [ref=e134]:
+                        - img "r/sports icon" [ref=e138]
+                        - generic [ref=e139]: r/sports
+                        - generic [ref=e140]: and more
+                - listitem [ref=e143]:
+                  - link "r/movies - ‘Gremlins 3’ Officially in the Works at Warner Bros with Chris Columbus Directing, Steven Spielberg Producing Gremlins 3 confirmed ‘Gremlins 3’ Officially in the Works at Warner Bros with Chris Columbus Directing, Steven Spielberg Producing r/movies icon r/movies and more" [ref=e144] [cursor=pointer]:
+                    - /url: /search/?q=%22Gremlins+3%22&source=trending&cId=b33c4ca9-977d-4437-a853-9184a7d391d0&iId=89c5972f-b72c-49bd-8271-87d0a5323a4b
+                    - img "r/movies - ‘Gremlins 3’ Officially in the Works at Warner Bros with Chris Columbus Directing, Steven Spielberg Producing"
+                    - generic [ref=e146]:
+                      - heading "Gremlins 3 confirmed" [level=2] [ref=e147]
+                      - paragraph [ref=e148]: ‘Gremlins 3’ Officially in the Works at Warner Bros with Chris Columbus Directing, Steven Spielberg Producing
+                      - generic [ref=e149]:
+                        - img "r/movies icon" [ref=e153]
+                        - generic [ref=e154]: r/movies
+                        - generic [ref=e155]: and more
+                - listitem [ref=e158]:
+                  - link "r/politics - Trump unveils deal to expand coverage and lower costs on obesity drugs Trump to cut weight-drug costs Trump unveils deal to expand coverage and lower costs on obesity drugs r/politics icon r/politics and more" [ref=e159] [cursor=pointer]:
+                    - /url: /search/?q=Trump+AND+deal+AND+%28%22obesity%22+OR+%22Weight+loss%22%29&source=trending&cId=b33c4ca9-977d-4437-a853-9184a7d391d0&iId=cd7fb1b2-b4bb-40cd-8715-217978c45f07
+                    - img "r/politics - Trump unveils deal to expand coverage and lower costs on obesity drugs"
+                    - generic [ref=e161]:
+                      - heading "Trump to cut weight-drug costs" [level=2] [ref=e162]
+                      - paragraph [ref=e163]: Trump unveils deal to expand coverage and lower costs on obesity drugs
+                      - generic [ref=e164]:
+                        - img "r/politics icon" [ref=e168]
+                        - generic [ref=e169]: r/politics
+                        - generic [ref=e170]: and more
+                - listitem [ref=e173]:
+                  - 'link "r/pokemon - New Official Artwork for Legends Z-A Mega Dimensions, Legends Z-A: Mega Dimension New Official Artwork for Legends Z-A Mega Dimensions, r/pokemon icon r/pokemon and more" [ref=e174] [cursor=pointer]':
+                    - /url: /search/?q=%22Mega+dimension%22&source=trending&cId=b33c4ca9-977d-4437-a853-9184a7d391d0&iId=2b230ad4-552e-4c72-b563-81d52a7e436a
+                    - img "r/pokemon - New Official Artwork for Legends Z-A Mega Dimensions,"
+                    - generic [ref=e176]:
+                      - 'heading "Legends Z-A: Mega Dimension" [level=2] [ref=e177]'
+                      - paragraph [ref=e178]: New Official Artwork for Legends Z-A Mega Dimensions,
+                      - generic [ref=e179]:
+                        - img "r/pokemon icon" [ref=e183]
+                        - generic [ref=e184]: r/pokemon
+                        - generic [ref=e185]: and more
+                - listitem [ref=e188]:
+                  - link "r/MichaelJackson - Michael (2026) Official Teaser - Jaafar Jackson Michael Jackson biopic teaser Michael (2026) Official Teaser - Jaafar Jackson r/MichaelJackson icon r/MichaelJackson and more" [ref=e189] [cursor=pointer]:
+                    - /url: /search/?q=Michael+AND+teaser&source=trending&cId=b33c4ca9-977d-4437-a853-9184a7d391d0&iId=7971c77a-9d6e-42ca-9aa7-656bbdb82fa0
+                    - img "r/MichaelJackson - Michael (2026) Official Teaser - Jaafar Jackson"
+                    - generic [ref=e191]:
+                      - heading "Michael Jackson biopic teaser" [level=2] [ref=e192]
+                      - paragraph [ref=e193]: Michael (2026) Official Teaser - Jaafar Jackson
+                      - generic [ref=e194]:
+                        - img "r/MichaelJackson icon" [ref=e198]
+                        - generic [ref=e199]: r/MichaelJackson
+                        - generic [ref=e200]: and more
+            - button "Next" [ref=e201]:
+              - button "Next" [ref=e202] [cursor=pointer]:
+                - img [ref=e205]
+          - generic [ref=e207]:
+            - generic:
+              - generic:
+                - link "Skip to Navigation" [ref=e208] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "Skip to Right Sidebar" [ref=e209] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=e210]:
+            - main [ref=e211]:
+              - generic [ref=e214]:
+                - generic [ref=e215]:
+                  - generic "Sort by" [ref=e218]:
+                    - 'button "Sort by: Best" [ref=e220] [cursor=pointer]':
+                      - generic [ref=e222]: Best
+                      - img [ref=e224]
+                  - generic "Sort by" [ref=e228]:
+                    - 'button "Sort by: Everywhere" [ref=e230] [cursor=pointer]':
+                      - generic [ref=e232]: Everywhere
+                      - img [ref=e234]
+                - generic "View" [ref=e239]:
+                  - button "View:" [ref=e241] [cursor=pointer]:
+                    - img [ref=e244]
+                    - img [ref=e247]
+              - separator [ref=e249]
+              - generic [ref=e250]:
+                - heading "Feed" [level=1] [ref=e252]
+                - generic:
+                  - article "Eddie Murphy’s uncle" [ref=e253]:
+                    - generic [ref=e254] [cursor=pointer]:
+                      - link "Eddie Murphy’s uncle" [ref=e255]:
+                        - /url: /r/ContagiousLaughter/comments/1opwizl/eddie_murphys_uncle/
+                        - generic [ref=e256]:
+                          - generic: Eddie Murphy’s uncle
+                      - generic [ref=e257]:
+                        - generic [ref=e258]:
+                          - generic [ref=e259]:
+                            - generic "r/ContagiousLaughter" [ref=e261]:
+                              - link "r/ContagiousLaughter" [ref=e262]:
+                                - /url: /r/ContagiousLaughter/
+                                - img [ref=e266]
+                                - generic [ref=e268]: r/ContagiousLaughter
+                            - 'generic "Community status: snoo_joy" [ref=e269]':
+                              - button "snoo_joy" [ref=e273]:
+                                - img "snoo_joy" [ref=e274]
+                          - generic [ref=e275]: •
+                          - time [ref=e277]: 8 hr. ago
+                        - generic [ref=e278]:
+                          - button "Join" [ref=e280]
+                          - button "Open user actions" [ref=e284]:
+                            - img [ref=e287]
+                      - heading "Eddie Murphy’s uncle" [level=2] [ref=e291]:
+                        - link "Eddie Murphy’s uncle" [ref=e292]:
+                          - /url: /r/ContagiousLaughter/comments/1opwizl/eddie_murphys_uncle/
+                      - generic [ref=e298]:
+                        - generic "video player" [ref=e299]
+                        - generic [ref=e300]:
+                          - generic [ref=e301]:
+                            - button "Toggle playback" [ref=e302]:
+                              - img [ref=e303]
+                            - generic "Media time" [ref=e305]
+                            - generic [ref=e311]:
+                              - generic [ref=e312]: 0:00
+                              - generic [ref=e313]: / 0:00
+                            - button "Toggle captions" [ref=e314]:
+                              - img [ref=e315]
+                            - generic [ref=e318]:
+                              - button "Settings" [ref=e319]:
+                                - img [ref=e320]
+                              - generic:
+                                - button:
+                                  - generic:
+                                    - img
+                                  - generic: Auto
+                            - button "Toggle fullscreen" [ref=e322]:
+                              - img [ref=e323]
+                          - button "Toggle volume" [ref=e328]:
+                            - img [ref=e329]
+                      - generic "Actions available for this post" [ref=e332]:
+                        - generic [ref=e334]:
+                          - button "Upvote" [ref=e335]:
+                            - img [ref=e337]
+                            - generic [ref=e339]:
+                              - generic: Upvote
+                          - generic [ref=e341]: 15K
+                          - button "Downvote" [ref=e342]:
+                            - img [ref=e344]
+                            - generic [ref=e346]:
+                              - generic: Downvote
+                        - link "312 Go to comments" [ref=e347]:
+                          - /url: /r/ContagiousLaughter/comments/1opwizl/eddie_murphys_uncle/
+                          - generic [ref=e348]:
+                            - img [ref=e350]
+                            - generic [ref=e353]: "312"
+                          - generic [ref=e354]:
+                            - generic: Go to comments
+                        - button "Give award" [ref=e356]:
+                          - img [ref=e359]
+                        - button "Share" [ref=e364]:
+                          - generic [ref=e365]:
+                            - img [ref=e367]
+                            - generic [ref=e369]: Share
+                  - separator [ref=e370]
+                  - generic [ref=e372]:
+                    - generic:
+                      - 'generic "Advertisement: Plan the perfect party using the all-new Alexa+. Our smartest, most proactive AI assistant yet." [ref=e373]':
+                        - 'link "Advertisement: Plan the perfect party using the all-new Alexa+. Our smartest, most proactive AI assistant yet." [ref=e374] [cursor=pointer]':
+                          - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                      - generic [ref=e375]:
+                        - generic [ref=e376]:
+                          - link "u/amazonalexa avatar u/amazonalexa" [ref=e379] [cursor=pointer]:
+                            - /url: /user/amazonalexa/
+                            - img "u/amazonalexa avatar" [ref=e384]
+                            - generic [ref=e385]: u/amazonalexa
+                          - generic [ref=e386]: •
+                          - link "Promoted" [ref=e388] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                            - generic [ref=e389]: Promoted
+                          - link [ref=e391] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                        - button "Open user actions" [ref=e395] [cursor=pointer]:
+                          - img [ref=e398]
+                      - heading "Plan the perfect party using the all-new Alexa+. Our smartest, most proactive AI assistant yet." [level=2] [ref=e402]:
+                        - link "Plan the perfect party using the all-new Alexa+. Our smartest, most proactive AI assistant yet." [ref=e405] [cursor=pointer]:
+                          - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                          - generic: Plan the perfect party using the all-new Alexa+. Our smartest, most proactive AI assistant yet.
+                      - generic [ref=e406]:
+                        - generic [ref=e412]:
+                          - generic "video player" [ref=e413]
+                          - generic:
+                            - generic:
+                              - img
+                        - separator [ref=e414]
+                        - generic [ref=e415]:
+                          - link [ref=e417] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                          - generic [ref=e418]:
+                            - link "amazon.com" [ref=e421] [cursor=pointer]:
+                              - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                              - generic: amazon.com
+                            - link "Learn More" [ref=e423] [cursor=pointer]:
+                              - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                              - generic [ref=e425]:
+                                - generic: Learn More
+                      - generic "Actions available for this post" [ref=e426]:
+                        - generic [ref=e428]:
+                          - button "Upvote" [ref=e429] [cursor=pointer]:
+                            - img [ref=e431]
+                            - generic [ref=e433]:
+                              - generic: Upvote
+                          - generic [ref=e435]: "15"
+                          - button "Downvote" [ref=e436] [cursor=pointer]:
+                            - img [ref=e438]
+                            - generic [ref=e440]:
+                              - generic: Downvote
+                        - link "0 Go to comments" [ref=e441] [cursor=pointer]:
+                          - /url: /user/amazonalexa/comments/1opjyos/plan_the_perfect_party_using_the_allnew_alexa_our/?p=1&impressionid=5721099770127207882
+                          - generic [ref=e442]:
+                            - img [ref=e444]
+                            - generic [ref=e447]: "0"
+                          - generic [ref=e448]:
+                            - generic: Go to comments
+                        - button "Share" [ref=e452] [cursor=pointer]:
+                          - generic [ref=e453]:
+                            - img [ref=e455]
+                            - generic [ref=e457]: Share
+                        - link [ref=e459] [cursor=pointer]:
+                          - /url: https://alb.reddit.com/cr?za=s3rsNVsmsq6sidt17CwzTea9-_fFIRX-U-mdomd5Fk1k7S2NKhEh5Y5BqqNOMQFzXRmpuJvNJ5t8nbFOTAPuJ1Yc_g-Jc6mxnpWP27y8HbxskguN4izzDTjBFP9rQZiBFuJzOgRA6RSzVS-uSSeZ3sJbd6M5nj0uLN3po-Izp_usB5Ve-8Nh_vp_SbbBlci41-MxgJEeqLKW7owc-PlrrOHPPIGgK3GEHO0U-OuHTB09TqsUNgCN0acDy1knCFlaSTQZ0U3qV-ftPzG4aCLVJzvS7fmOWUPNQJlhCzssrFT9HICc8asN7FiIZ2Ax4VKeiBbnetzl-GjULXVvIEh65pGjtRtQ0cMgONHPnrPfJz40KR6b3XS5tHtNE5bK2uwrI3HXBN8iOddCRMhx9KzYdYycckbvqI-HzoYtiPC4zCY64UG88O5w19B59l9Nvo7wKD3861HhJZw7RD88NCtzDJij4aXJXgTYW5x05WVAq-E8hu6Uzqo9h2u6qNjVRUVbxLNerWXXSlj1hH8iINai1n_hUkw-BizT_SHBoxJ-oW1e5iY5Hj6mic4Kbhg52YylRC_cRhdXmt0gaF0xTGrhushT24nMST8jz9-3TWDfUqlfrxoG&zp=tM9VYjaoYzViAHuZb_ICgT33ruU8rrcVvyjpSNX7LE2m1ZUjVtnVFC6HOdQUu8JliHFvUjykHYPuDmNwyK31opBqlxkeUn8e-xLZckvAZ3zH3CMZtO66hG0IzwOrI896Rx375f62Cu4rd5kouNwyD-b-DaLbx3Xxpiou4cc5RsXlGK8BxXdm_9fpo1uv-S0ZO2K1ym8vhoxO3XdDEk3jHvnZmLoMNqXi6rfhYSI2NheT1R3pl5o4qCPnULU0XRczAHG_bBVCKmY21ouHa5ohDhUXT6f8y4aFiTTIV7y1FF9XMWfHTPeHazHSSLpmKdG95YswfVy-iLSPn8IZ
+                  - separator [ref=e460]
+                  - article "This is too wholesome" [ref=e461]:
+                    - generic [ref=e462] [cursor=pointer]:
+                      - link "This is too wholesome" [ref=e463]:
+                        - /url: /r/MadeMeSmile/comments/1opwt6n/this_is_too_wholesome/
+                        - generic [ref=e464]:
+                          - generic: This is too wholesome
+                      - generic [ref=e465]:
+                        - generic [ref=e466]:
+                          - generic "r/MadeMeSmile" [ref=e469]:
+                            - link "r/MadeMeSmile icon r/MadeMeSmile" [ref=e470]:
+                              - /url: /r/MadeMeSmile/
+                              - img "r/MadeMeSmile icon" [ref=e474]
+                              - generic [ref=e475]: r/MadeMeSmile
+                          - generic [ref=e476]: •
+                          - time [ref=e478]: 7 hr. ago
+                        - generic [ref=e479]:
+                          - button "Join" [ref=e481]
+                          - button "Open user actions" [ref=e485]:
+                            - img [ref=e488]
+                      - heading "This is too wholesome" [level=2] [ref=e492]:
+                        - link "This is too wholesome" [ref=e493]:
+                          - /url: /r/MadeMeSmile/comments/1opwt6n/this_is_too_wholesome/
+                      - generic [ref=e501]:
+                        - generic [ref=e502]:
+                          - button "Toggle playback" [ref=e503]:
+                            - img [ref=e504]
+                          - generic "Media time" [ref=e506]
+                          - generic [ref=e512]:
+                            - generic [ref=e513]: 0:00
+                            - generic [ref=e514]: / 0:00
+                          - button "Toggle captions" [ref=e515]:
+                            - img [ref=e516]
+                          - generic [ref=e519]:
+                            - button "Settings" [ref=e520]:
+                              - img [ref=e521]
+                            - generic:
+                              - button:
+                                - generic:
+                                  - img
+                                - generic: Auto
+                          - button "Toggle fullscreen" [ref=e523]:
+                            - img [ref=e524]
+                        - button "Toggle volume" [ref=e529]:
+                          - img [ref=e530]
+                      - generic "Actions available for this post" [ref=e533]:
+                        - generic [ref=e535]:
+                          - button "Upvote" [ref=e536]:
+                            - img [ref=e538]
+                            - generic [ref=e540]:
+                              - generic: Upvote
+                          - generic [ref=e542]: 38K
+                          - button "Downvote" [ref=e543]:
+                            - img [ref=e545]
+                            - generic [ref=e547]:
+                              - generic: Downvote
+                        - link "642 Go to comments" [ref=e548]:
+                          - /url: /r/MadeMeSmile/comments/1opwt6n/this_is_too_wholesome/
+                          - generic [ref=e549]:
+                            - img [ref=e551]
+                            - generic [ref=e554]: "642"
+                          - generic [ref=e555]:
+                            - generic: Go to comments
+                        - button "Give award, 2 awards given" [ref=e557]:
+                          - generic [ref=e562]: "2"
+                        - button "Share" [ref=e566]:
+                          - generic [ref=e567]:
+                            - img [ref=e569]
+                            - generic [ref=e571]: Share
+                  - separator [ref=e572]
+                  - 'article "OC: Trump looks on after a man fainted during an announcement in the Oval Office" [ref=e573]':
+                    - generic [ref=e574] [cursor=pointer]:
+                      - 'link "OC: Trump looks on after a man fainted during an announcement in the Oval Office" [ref=e575]':
+                        - /url: /r/pics/comments/1oq6uj5/oc_trump_looks_on_after_a_man_fainted_during_an/
+                        - generic [ref=e576]:
+                          - generic: "OC: Trump looks on after a man fainted during an announcement in the Oval Office"
+                      - generic [ref=e577]:
+                        - generic [ref=e578]:
+                          - generic [ref=e579]:
+                            - generic "r/pics" [ref=e581]:
+                              - link "r/pics icon r/pics" [ref=e582]:
+                                - /url: /r/pics/
+                                - img "r/pics icon" [ref=e586]
+                                - generic [ref=e587]: r/pics
+                            - 'generic "Community status: Earn double karma when you post non-political content!" [ref=e588]':
+                              - button "upvote" [ref=e592]:
+                                - img "upvote" [ref=e593]
+                          - generic [ref=e594]: •
+                          - time [ref=e596]: 42 min. ago
+                        - generic [ref=e597]:
+                          - button "Join" [ref=e599]
+                          - button "Open user actions" [ref=e603]:
+                            - img [ref=e606]
+                      - 'heading "OC: Trump looks on after a man fainted during an announcement in the Oval Office" [level=2] [ref=e610]':
+                        - 'link "OC: Trump looks on after a man fainted during an announcement in the Oval Office" [ref=e611]':
+                          - /url: /r/pics/comments/1oq6uj5/oc_trump_looks_on_after_a_man_fainted_during_an/
+                      - 'img "r/pics - OC: Trump looks on after a man fainted during an announcement in the Oval Office" [ref=e617]'
+                      - generic "Actions available for this post" [ref=e618]:
+                        - generic [ref=e620]:
+                          - button "Upvote" [ref=e621]:
+                            - img [ref=e623]
+                            - generic [ref=e625]:
+                              - generic: Upvote
+                          - generic [ref=e627]: 19K
+                          - button "Downvote" [ref=e628]:
+                            - img [ref=e630]
+                            - generic [ref=e632]:
+                              - generic: Downvote
+                        - link "2K Go to comments" [ref=e633]:
+                          - /url: /r/pics/comments/1oq6uj5/oc_trump_looks_on_after_a_man_fainted_during_an/
+                          - generic [ref=e634]:
+                            - img [ref=e636]
+                            - generic [ref=e639]: 2K
+                          - generic [ref=e640]:
+                            - generic: Go to comments
+                        - button "Give award, 4 awards given" [ref=e642]:
+                          - generic [ref=e647]: "4"
+                        - button "Share" [ref=e651]:
+                          - generic [ref=e652]:
+                            - img [ref=e654]
+                            - generic [ref=e656]: Share
+                  - separator [ref=e657]
+                - img [ref=e663]
+            - generic [ref=e676]:
+              - complementary [ref=e678]:
+                - article [ref=e682]:
+                  - generic [ref=e683]:
+                    - generic [ref=e684]: Promoted
+                    - button "Open user actions" [ref=e689] [cursor=pointer]:
+                      - img [ref=e692]
+                  - link "sidebar promoted post thumbnail" [ref=e695] [cursor=pointer]:
+                    - /url: https://alb.reddit.com/cr?za=lUZ6qmMZ1Mfh4A-2IS2a61RoJglr6ff2OEoWnrrDJi4OfT-eqS1bJmRWC4NPRQ1p5OO4ihfNz8syBPrjNmLBQyCX3HLLjAANvpOc43Re8BuOjCmzJ3gwRV8Vs7O2NQWcfFumXSpK9wWkD8nQa6v3jwRZUWXD-w-5DnoDM8Mmd1CrXx8VCXdMNW5IpvvkSMRNm9pSN8bMljyF2zAZVEgbUT1lZAqRsQ-xL0mXsSAEI4He_vrzdSE5zF-s7mBtfs3tPuUUfReOyDp0rmPa_Tr0f8DGnIPNrngDypuQSoqyRpfJVObfhKcU2z9jYimfgKaiTpAZo9OvN1fieuKcROjHhxFWjPMSM--j9o4JbkWxKAgRpDnTBIxkypNxKxAbPxppjM4YMZPW7WxlskSrFDd_RTt4duQlHEUeeCGpn22WTjekVlCqPaaiSCmv5o7toXAFI89N8NPZZvgh4EfsrRQfr9crWR_miQf2stoQfDwlIsusBsFHxZEtrnhnnUADPVHzU4ASdwVO2qasweo70C54w5V_7VdwyAiPG1dtCkgJqPNsKOCtFcmZCz4DbGZRe659K6VfTEKsry5KOxRJTjue_U38HLXMxABN3s1_s66lglVWlmim&zp=a3G-VLktL1vz_huiosYPcSbx40KMH-7hrJ4g6Y9UYLfUg-xgr4SXV5gwcDke99Ufgps-5irR-RjagrRvkiKiA9_qcpRT994NWG5ho_ermdResmeaf4hmxIiFOdKeF8JUrzTM9_NWhrixlr3k61IelFG0u1S71fsNKJWJekBTrrgi2-rkKfMNq746aqUPPVCZnFOcoD1hvx0vQ5XG0XU5nImjqDk9sY71ba0Vc4-zAR6iuzqtmt_6b9HClw6xlbuRQPbmOy24lyfS3A91CG9Plj76Jkx6mHPXenkqbGMYqFUb_qOXZRpDiKJaAH-hXHYK6SeaIXJ6mHCw4hWZ
+                    - img "sidebar promoted post thumbnail" [ref=e697]
+                - complementary "Popular Communities" [ref=e698]:
+                  - generic [ref=e699]:
+                    - heading "Popular Communities" [level=2] [ref=e701]:
+                      - generic [ref=e702]: Popular Communities
+                    - listitem [ref=e703]:
+                      - list [ref=e704]:
+                        - link "r/NoStupidQuestions icon r/NoStupidQuestions 6,632,477 members" [ref=e705] [cursor=pointer]:
+                          - /url: /r/NoStupidQuestions
+                          - generic [ref=e706]:
+                            - img "r/NoStupidQuestions icon" [ref=e711]
+                            - generic [ref=e712]:
+                              - generic [ref=e714]: r/NoStupidQuestions
+                              - generic [ref=e715]: 6,632,477 members
+                        - link "r/Minecraft icon r/Minecraft 8,522,147 members" [ref=e716] [cursor=pointer]:
+                          - /url: /r/Minecraft
+                          - generic [ref=e717]:
+                            - img "r/Minecraft icon" [ref=e722]
+                            - generic [ref=e723]:
+                              - generic [ref=e725]: r/Minecraft
+                              - generic [ref=e726]: 8,522,147 members
+                        - link "r/Fitness 12,425,548 members" [ref=e727] [cursor=pointer]:
+                          - /url: /r/Fitness
+                          - generic [ref=e728]:
+                            - img [ref=e733]
+                            - generic [ref=e735]:
+                              - generic [ref=e737]: r/Fitness
+                              - generic [ref=e738]: 12,425,548 members
+                        - link "r/DnD icon r/DnD 4,165,947 members" [ref=e739] [cursor=pointer]:
+                          - /url: /r/DnD
+                          - generic [ref=e740]:
+                            - img "r/DnD icon" [ref=e745]
+                            - generic [ref=e746]:
+                              - generic [ref=e748]: r/DnD
+                              - generic [ref=e749]: 4,165,947 members
+                        - link "r/videos icon r/videos 26,742,083 members" [ref=e750] [cursor=pointer]:
+                          - /url: /r/videos
+                          - generic [ref=e751]:
+                            - img "r/videos icon" [ref=e756]
+                            - generic [ref=e757]:
+                              - generic [ref=e759]: r/videos
+                              - generic [ref=e760]: 26,742,083 members
+                        - button "See more" [ref=e761] [cursor=pointer]:
+                          - generic [ref=e763]: See more
+                - article [ref=e767]:
+                  - generic [ref=e768]:
+                    - generic [ref=e769]: Promoted
+                    - button "Open user actions" [ref=e774] [cursor=pointer]:
+                      - img [ref=e777]
+                  - link "sidebar promoted post thumbnail" [ref=e780] [cursor=pointer]:
+                    - /url: https://alb.reddit.com/cr?za=7qSsVtHRxJcWO1vqfl3mTSoh2imYPLYoE7b8BJx1AG2YfTUXJSJ5WnoKFolgOooA2L6S-zblPtNSE9E8zo1YJAgtrTACk_V0KG3ZClvYL3bQwrlKnQNMuVo6vhJCVG_ZWozJffjZHmSQWDxsEdXVnV2dNqDP1LyBt94Wkg4uinjoXfxf38ZcT8XNL-Zmnw3rNQjhB0afayFLbBLHTNgsCKnFZJgBjwGL_bNPtu6W7VUDlnlQ5IOgzZlkjiYCqusI5qfpU63Fm96-O7Q7iICEv0gIqZ1VpOxPhylu5BPNtba4eC7bCKNI0O991iil_1LITt5OSRjuqFSbV3VErNIyaO6SIANl3Rr83pG9YZtqe0hfgntz4XIrJ2P9TNfBySLKG1bROKU_Xd8GDPRHSI3IWGT8mOC1KNIbxVNkBLVa0qdyh_pF9SsMbZHdosnXMsSNSgKheALzrsr8lOMF6vRo8gswaHMCXfUzfb81oCqYuPqiixjoyN53yh6jFcciHrFCNGRCoUuNA0r9L8dhrHQyXe6_o6A8OJkzX8PUSgttOYbzIpGpHBjdZYdQURT0DgT-lQpBdAzuBtFjlU9q409Hc1MtDyrdqYRR7UXryMOdwGesZ1wv&zp=i6K7w-H7Q3w4f9q_CZZHviRG39xtXwxzTp6qgox2nxbL_aF5KhSHYx2ZU75VxtJoP34i91kOgENXiNW63TxvNZiaDQeAkiGmsjX3yTYAleYTU_72zs5eWuvWAie-X18jHrZFmVWqp6phaWoI54rYWrmciSih-Mwk_WXwwB-8ezGPMVEf56Lt73GCLrwjyCoM-3xtcxEHJOl01G4fHoZ75WBwY75OPNWNbmnbu9FLCXQTNmRPqx127PgVWs8dMRSHo0Rioc6pGizrsYwcQptfTToI3ZrZa5jVXiPTUB8Km7wzaUCYHvuT9LKnoQhAVyXSHD2zQjvV50IxZoBJ
+                    - img "sidebar promoted post thumbnail" [ref=e782]
+              - generic [ref=e784]:
+                - link "Reddit Rules" [ref=e787] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/content-policy
+                - link "Privacy Policy" [ref=e790] [cursor=pointer]:
+                  - /url: https://www.reddit.com/policies/privacy-policy
+                - link "User Agreement" [ref=e793] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/user-agreement
+                - link "Accessibility" [ref=e796] [cursor=pointer]:
+                  - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - link "Reddit, Inc. © 2025. All rights reserved." [ref=e798] [cursor=pointer]:
+                  - /url: https://redditinc.com
+        - generic [ref=e800]:
+          - button "Collapse Navigation" [ref=e803] [cursor=pointer]:
+            - img [ref=e806]
+            - generic [ref=e808]:
+              - generic: Collapse Navigation
+          - navigation "Primary" [ref=e813]:
+            - generic [ref=e815]:
+              - link "Home" [ref=e817] [cursor=pointer]:
+                - /url: /?feed=home
+                - generic [ref=e818]:
+                  - img [ref=e820]
+                  - generic [ref=e823]: Home
+              - link "Popular" [ref=e825] [cursor=pointer]:
+                - /url: /r/popular/
+                - generic [ref=e826]:
+                  - img [ref=e828]
+                  - generic [ref=e831]: Popular
+              - link "Answers BETA" [ref=e833] [cursor=pointer]:
+                - /url: /answers/
+                - generic [ref=e834]:
+                  - img [ref=e836]
+                  - generic [ref=e840]:
+                    - generic [ref=e841]: Answers
+                    - generic [ref=e842]: BETA
+              - link "Explore" [ref=e844] [cursor=pointer]:
+                - /url: /explore/
+                - generic [ref=e845]:
+                  - img [ref=e847]
+                  - generic [ref=e850]: Explore
+            - separator [ref=e851]
+            - navigation "Reddit resources" [ref=e852]:
+              - group [ref=e854]:
+                - generic "RESOURCES" [ref=e855] [cursor=pointer]:
+                  - generic [ref=e857]:
+                    - generic [ref=e860]: RESOURCES
+                    - img [ref=e863]
+                - generic [ref=e866]:
+                  - link "About Reddit" [ref=e868] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=e869]:
+                      - img [ref=e871]
+                      - generic [ref=e875]: About Reddit
+                  - link "Advertise" [ref=e877] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=e878]:
+                      - img [ref=e880]
+                      - generic [ref=e884]: Advertise
+                  - link "Developer Platform" [ref=e886] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=e887]:
+                      - img [ref=e889]
+                      - generic [ref=e893]: Developer Platform
+                  - link "Reddit Pro BETA" [ref=e895] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=e896]:
+                      - img [ref=e898]
+                      - generic [ref=e902]:
+                        - generic [ref=e903]: Reddit Pro
+                        - generic [ref=e904]: BETA
+                  - link "Help" [ref=e906] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=e907]:
+                      - img [ref=e909]
+                      - generic [ref=e913]: Help
+                  - link "Blog" [ref=e915] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=e916]:
+                      - img [ref=e918]
+                      - generic [ref=e922]: Blog
+                  - link "Careers" [ref=e924] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=e925]:
+                      - img [ref=e927]
+                      - generic [ref=e931]: Careers
+                  - link "Press" [ref=e933] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=e934]:
+                      - img [ref=e936]
+                      - generic [ref=e940]: Press
+                  - separator [ref=e941]
+                  - link "Communities" [ref=e943] [cursor=pointer]:
+                    - /url: https://www.reddit.com/best/communities/1/
+                    - generic [ref=e944]:
+                      - img [ref=e946]
+                      - generic [ref=e950]: Communities
+                  - link "Best of Reddit" [ref=e952] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2025/global/
+                    - generic [ref=e953]:
+                      - img [ref=e955]
+                      - generic [ref=e960]: Best of Reddit
+                  - link "Best of Reddit in Portuguese" [ref=e962] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2025/tl-pt-BR/
+                    - generic [ref=e963]:
+                      - img [ref=e965]
+                      - generic [ref=e969]: Best of Reddit in Portuguese
+                  - link "Best of Reddit in German" [ref=e971] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2025/tl-de/
+                    - generic [ref=e972]:
+                      - img [ref=e974]
+                      - generic [ref=e978]: Best of Reddit in German
+                  - separator [ref=e979]
+                  - link "Reddit Rules" [ref=e981] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=e982]:
+                      - img [ref=e984]
+                      - generic [ref=e988]: Reddit Rules
+                  - link "Privacy Policy" [ref=e990] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=e991]:
+                      - img [ref=e993]
+                      - generic [ref=e997]: Privacy Policy
+                  - link "User Agreement" [ref=e999] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=e1000]:
+                      - img [ref=e1002]
+                      - generic [ref=e1006]: User Agreement
+                  - link "Accessibility" [ref=e1008] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=e1009]:
+                      - img [ref=e1011]
+                      - generic [ref=e1016]: Accessibility
+            - link "Reddit, Inc. © 2025. All rights reserved." [ref=e1018] [cursor=pointer]:
+              - /url: https://redditinc.com
+```
