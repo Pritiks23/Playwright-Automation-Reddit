@@ -1,4 +1,5 @@
 # Reddit Playwright Test Suite
+<img width="913" height="787" alt="Screen Shot 2025-11-06 at 11 13 56 AM" src="https://github.com/user-attachments/assets/e715f0e6-7661-4105-8a21-3d60a85eec22" />
 
 A comprehensive Playwright TypeScript test suite for testing Reddit.com functionality. This project implements the Page Object Model pattern and provides robust end-to-end tests for Reddit's homepage and search features.
 
